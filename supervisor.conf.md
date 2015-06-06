@@ -1,3 +1,5 @@
+### **Настройки конфигурационного файла supervisor**
+
 [program:appserv]
 user=www-data
 command=celery worker -A app -Q appserv -f logs/celery/appserv.log -l info --autoscale=2,1
